@@ -205,24 +205,26 @@
    <div class="card">
     <h3>Windows</h3>
     <p>Windows 10 or 11, 64-bit</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-Setup-x64.exe">Download for Windows</a>
-    <p class="hash">Version 1.4.8 · SHA-256<br><code>e029d040c327fefa4e38ed9b4e16f91d223e5202cf58c6b31c235d21eb0b4f0e</code></p>
+    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.4.10-Setup-x64.exe">Download for Windows</a>
+    <p class="hash">Version 1.4.10 · SHA-256<br><code>9ee263112ba8ab8335f1db6d51c8959d7d1ada2ea60197eef1b1c39bfd6bb5da</code></p>
    </div>
    <div class="card">
     <h3>macOS</h3>
     <p>macOS 11 or later, Apple Silicon (M1 and newer). Intel Macs are not supported.</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-macOS-AppleSilicon.dmg">Download for Mac</a>
-    <p class="hash">Version 1.4.8 · SHA-256<br><code>24954239ffbff5283d64a0b515f52c7ec9335103f5bc550544ca93437aafd0c0</code></p>
+    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.4.10-macOS-AppleSilicon.dmg">Download for Mac</a>
+    <p class="hash">Version 1.4.10 · SHA-256<br><code>4e04786b1e47a40670211621083c04d7f5469cfed2ea5a31087086d400abf532</code></p>
    </div>
    </div>
   <details class="safe" id="whats-new">
-   <summary>What’s new in 1.4.8</summary>
+   <summary>What’s new in 1.4.10</summary>
    <div class="safe-body">
-    <p>Faster and lighter on very large libraries.</p>
+    <p>Everything feels faster, and very large libraries stay out of the way.</p>
     <ul>
-     <li><strong>Faster startup on big libraries.</strong> The full library check now runs only after a crash, not on every launch: a 100,000-sound library opens in about two seconds.</li>
-     <li><strong>Faster search and lower memory.</strong> Search on a huge library answers in well under a second, and memory use drops sharply.</li>
-     <li><strong>In-app updates (from 1.4.7).</strong> When a new version is out, Hertz Sync offers <i>Install update</i>: it downloads the signed installer, verifies it, installs it and restarts. Your library, licence and settings are kept.</li>
+     <li><strong>Instant navigation.</strong> Changing view no longer waits for a page animation, and scrolling is throttled to one layout read per frame.</li>
+     <li><strong>Search at scale.</strong> A full-text index answers searches in milliseconds on a 100,000-sound library; a 1,000,000-sound library keeps paginated rows at about 13 ms per page.</li>
+     <li><strong>No more full-library loads.</strong> Scanning, organising, undo, cleanup and background listening ask the database only for what they show.</li>
+     <li><strong>Playback starts sooner.</strong> A sound's waveform is decoded once and reused, and the window composes on the GPU again.</li>
+     <li><strong>Smaller fixes.</strong> Dig's selected colours are back, duplicate lists say when they stop at 2,000 groups, and the macOS build name follows the version automatically.</li>
     </ul>
     <p><a href="https://github.com/rc0900989-rgb/hertzsync/releases">All versions and release notes</a></p>
    </div>
