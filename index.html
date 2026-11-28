@@ -16,7 +16,7 @@
 <body>
 <header class="top">
  <div class="wrap">
-  <a class="brand" href="./"><img src="favicon.svg" alt=""><span>Hertz Sync<small class="by">by Vykra</small></span></a>
+  <a class="brand" href="./"><img src="favicon.svg" alt=""><span>Hertz Sync<small class="by">by unsetlab</small></span></a>
   <nav class="links">
    <a href="#sync">In sync</a>
    <a href="#find">Find</a>
@@ -205,26 +205,25 @@
    <div class="card">
     <h3>Windows</h3>
     <p>Windows 10 or 11, 64-bit</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.4.10-Setup-x64.exe">Download for Windows</a>
-    <p class="hash">Version 1.4.10 · SHA-256<br><code>9ee263112ba8ab8335f1db6d51c8959d7d1ada2ea60197eef1b1c39bfd6bb5da</code></p>
+    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.5.0-Setup-x64.exe">Download for Windows</a>
+    <p class="hash">Version 1.5.0 · SHA-256<br><code>d5f663cd02ab4d7a7b75219db659f688684c6faa7eacef1f43f628d746cfb5e3</code></p>
    </div>
    <div class="card">
     <h3>macOS</h3>
     <p>macOS 11 or later, Apple Silicon (M1 and newer). Intel Macs are not supported.</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.4.10-macOS-AppleSilicon.dmg">Download for Mac</a>
-    <p class="hash">Version 1.4.10 · SHA-256<br><code>4e04786b1e47a40670211621083c04d7f5469cfed2ea5a31087086d400abf532</code></p>
+    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.5.0-macOS-AppleSilicon.dmg">Download for Mac</a>
+    <p class="hash">Version 1.5.0 · SHA-256<br><code>a143610313a8267249bee26ee0a628a4d29fdee57eee9bc79ff916f67c12d3bb</code></p>
    </div>
    </div>
   <details class="safe" id="whats-new">
-   <summary>What’s new in 1.4.10</summary>
+   <summary>What’s new in 1.5.0</summary>
    <div class="safe-body">
-    <p>Everything feels faster, and very large libraries stay out of the way.</p>
+    <p>A major studio workflow, audio engine, and scale upgrade.</p>
     <ul>
-     <li><strong>Instant navigation.</strong> Changing view no longer waits for a page animation, and scrolling is throttled to one layout read per frame.</li>
-     <li><strong>Search at scale.</strong> A full-text index answers searches in milliseconds on a 100,000-sound library; a 1,000,000-sound library keeps paginated rows at about 13 ms per page.</li>
-     <li><strong>No more full-library loads.</strong> Scanning, organising, undo, cleanup and background listening ask the database only for what they show.</li>
-     <li><strong>Playback starts sooner.</strong> A sound's waveform is decoded once and reused, and the window composes on the GPU again.</li>
-     <li><strong>Smaller fixes.</strong> Dig's selected colours are back, duplicate lists say when they stop at 2,000 groups, and the macOS build name follows the version automatically.</li>
+     <li><strong>2D/3D Sound Map &amp; AI Feel search.</strong> Explore up to 100,000 sounds on an interactive WebGL2 sound nebula, and search by mood or texture in plain language.</li>
+     <li><strong>Native low-latency playback.</strong> Direct Rust audio output with instant keyboard audition pre-decoding, Auto-Gain (-14 LUFS), and waveform region selection to find similar sounds.</li>
+     <li><strong>4-Stem separation, Audio-to-MIDI &amp; Sampler.</strong> Split tracks into Drums/Bass/Vocals/Other, extract MIDI notes on-device, and play any sample in the built-in polyphonic sampler.</li>
+     <li><strong>Producer workflow &amp; 1M-sound scale.</strong> Pack-My-Project for DAWs, NTFS hard-link dedup, persistent HNSW vector search, and background system-tray mode on Windows.</li>
     </ul>
     <p><a href="https://github.com/rc0900989-rgb/hertzsync/releases">All versions and release notes</a></p>
    </div>
@@ -274,7 +273,7 @@
   <div class="faq">
    <details><summary>Does it change or move my sample files?</summary><p>Not unless you ask it to. Categories live inside Hertz Sync. Sorting on disk copies your sounds into a new folder by default and leaves the originals where they are; moving is optional and can be undone.</p></details>
    <details><summary>Does anything get uploaded?</summary><p>No. Scanning, sorting and the AI listening all run on your computer, and it works offline. Online, it only checks your license key and checks GitHub for app updates.</p></details>
-   <details><summary>Who makes Hertz Sync?</summary><p>I’m Quillon Holden, an independent developer and music producer. I built Hertz Sync under my label Vykra because my own sample folders had become impossible to search, and finding a loop that fit the track took longer than making the track. Questions or ideas? Reply to your purchase email and it comes straight to me.</p></details>
+   <details><summary>Who makes Hertz Sync?</summary><p>I’m Quillon Holden, an independent developer and music producer. I built Hertz Sync under my label unsetlab because my own sample folders had become impossible to search, and finding a loop that fit the track took longer than making the track. Questions or ideas? Reply to your purchase email and it comes straight to me.</p></details>
    <details><summary>Can I get a refund?</summary><p>Yes. Within 7 days of buying, reply to your purchase email and you'll get a full refund, no reason needed. See the <a href="refund.html">refund policy</a>.</p></details>
   </div>
  </div>
@@ -291,7 +290,7 @@
 
 <footer>
  <div class="wrap">
-  <span>Hertz Sync is made by <b>Quillon Holden</b> at <b>Vykra</b>. © 2026 Vykra</span>
+  <span>Hertz Sync is made by <b>Quillon Holden</b> at <b>unsetlab</b>. © 2026 unsetlab</span>
   <span><a href="#computers">Move Pro to a new computer</a> · <a href="https://www.youtube.com/watch?v=0bkEMHHkZIo" target="_blank" rel="noopener">YouTube</a> · <a href="#support">Support</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refunds</a> · <a href="terms.html">Terms</a></span>
  </div>
 </footer>
