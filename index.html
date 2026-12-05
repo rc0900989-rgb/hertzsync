@@ -12,6 +12,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=40">
 <script src="theme.js"></script>
+<script src="downloads.js" defer></script>
 </head>
 <body>
 <header class="top">
@@ -206,20 +207,20 @@
    <div class="card">
     <h3>Windows</h3>
     <p>Windows 10 or 11, 64-bit</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.5.1-Setup-x64.exe">Download for Windows</a>
-    <p class="hash">Version 1.5.1 · SHA-256<br><code>b0068f7bb1bc576345c89f841e95b654adb8d93bfae8989aca9f2e8f2117ef86</code></p>
+    <a class="btn btn-primary" data-download="windows" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest">Download for Windows</a>
+    <p class="hash"><span data-download-version="windows">Latest release</span> · SHA-256<br><code data-download-sha="windows">available on the release page</code></p>
    </div>
    <div class="card">
     <h3>macOS</h3>
     <p>macOS 11 or later, Apple Silicon (M1 and newer). Intel Macs are not supported.</p>
-    <a class="btn btn-primary" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/HertzSync-1.5.1-macOS-AppleSilicon.dmg">Download for Mac</a>
-    <p class="hash">Version 1.5.1 · SHA-256<br><code>817ec27968db49c39f4de94192a3f39a6aded30421ff5a364a848b2c24167a36</code></p>
+    <a class="btn btn-primary" data-download="mac" href="https://github.com/rc0900989-rgb/hertzsync/releases/latest">Download for Mac</a>
+    <p class="hash"><span data-download-version="mac">Latest release</span> · SHA-256<br><code data-download-sha="mac">available on the release page</code></p>
    </div>
    </div>
   <details class="safe" id="whats-new">
-   <summary>What’s new in 1.5.1</summary>
+   <summary>What’s new in recent releases</summary>
    <div class="safe-body">
-    <p>Built for instant auditioning, faster workflows, and zero-friction DAW handoff.</p>
+    <p>1.5.1 highlights — built for instant auditioning, faster workflows, and zero-friction DAW handoff.</p>
     <ul>
      <li><strong>A/B Blind Compare &amp; Region Clip Export.</strong> Pin any sound as Reference B (<code>B</code> / <code>Shift+B</code>) to compare by ear, or drag-select any waveform region with zero-crossing snap to loop and drop straight into your DAW.</li>
      <li><strong>Build Around This Sound.</strong> Right-click any sound to generate a matching multi-part arrangement around it in Today’s Dig.</li>
@@ -242,7 +243,7 @@
      <li><b>macOS says the app "is damaged"</b>: open Terminal, run <code>xattr -dr com.apple.quarantine "/Applications/Hertz Sync.app"</code> and open the app again. This only removes the "downloaded from the internet" mark from Hertz Sync.</li>
     </ul>
     <p>You only do this once; after that Hertz Sync opens normally.</p>
-    <p>To check your download is the original, compare its SHA-256 with the one above (Windows: <code>certutil -hashfile HertzSync-1.5.1-Setup-x64.exe SHA256</code>; Mac: <code>shasum -a 256 HertzSync-1.5.1-macOS-AppleSilicon.dmg</code>). You can also scan it at <a href="https://www.virustotal.com/">VirusTotal</a>.</p>
+    <p>To check your download is the original, compare its SHA-256 with the one above (Windows: <code data-hash-command="windows">certutil -hashfile &lt;downloaded installer&gt; SHA256</code>; Mac: <code data-hash-command="mac">shasum -a 256 &lt;downloaded dmg&gt;</code>). You can also scan it at <a href="https://www.virustotal.com/">VirusTotal</a>.</p>
    </div>
   </details>
   <p class="note"><a href="https://github.com/rc0900989-rgb/hertzsync/releases">All versions and release notes</a></p>
