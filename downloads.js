@@ -1,30 +1,26 @@
-// Fills the download buttons from the release's signed update manifest, so a new release never
-// requires editing this page. The manifest is same-origin on the public release asset URL:
-// https://github.com/<repo>/releases/latest/download/latest.json
+// Fills the download buttons from downloads.json published next to this page, so a click saves
+// the installer directly instead of opening GitHub. Regenerate downloads.json for every release
+// (version + each installer's file name and SHA-256); no other edit to this page is needed.
 (function () {
   'use strict';
 
-  var MANIFEST = 'https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/latest.json';
+  var DATA = 'downloads.json';
   var RELEASES = 'https://github.com/rc0900989-rgb/hertzsync/releases/latest';
-  var PLATFORMS = {
-    // The Windows updater artifact IS the NSIS setup installer, so its signed hash is the web hash.
-    windows: { key: 'windows-x86_64', pattern: /setup.*\.exe$/i, command: 'certutil -hashfile {file} SHA256' },
-    // The macOS updater artifact is .app.tar.gz, not the .dmg offered here. Derive the DMG URL from
-    // the signed version and never display the tar.gz hash as if it were the DMG's.
-    mac: { key: 'darwin-aarch64', dmg: true }
+  var ASSET = 'https://github.com/rc0900989-rgb/hertzsync/releases/download/v';
+  var COMMANDS = {
+    windows: 'certutil -hashfile {file} SHA256',
+    mac: 'shasum -a 256 {file}'
   };
+  var SHA = /^[a-f0-9]{64}$/i;
+  var VERSION = /^(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)$/;
 
   function setText(selector, value) {
     var nodes = document.querySelectorAll(selector);
     for (var i = 0; i < nodes.length; i++) nodes[i].textContent = value;
   }
 
-  function fileName(url) {
-    try {
-      return decodeURIComponent(String(url).split('/').pop() || '');
-    } catch (e) {
-      return '';
-    }
+  function fileName(value) {
+    return typeof value === 'string' && /^[A-Za-z0-9._ -]+$/.test(value) ? value : '';
   }
 
   function showFallback() {
@@ -34,42 +30,22 @@
     for (var i = 0; i < links.length; i++) links[i].href = RELEASES;
   }
 
-  fetch(MANIFEST, { cache: 'no-store' })
+  fetch(DATA, { cache: 'no-store' })
     .then(function (response) {
-      if (!response.ok) throw new Error('manifest HTTP ' + response.status);
+      if (!response.ok) throw new Error('downloads HTTP ' + response.status);
       return response.json();
     })
-    .then(function (manifest) {
-      if (!manifest || typeof manifest.version !== 'string' || !manifest.platforms) {
-        throw new Error('manifest has no version/platforms');
-      }
-      Object.keys(PLATFORMS).forEach(function (name) {
-        var config = PLATFORMS[name];
-        var platform = manifest.platforms[config.key];
-        if (!platform || typeof platform.url !== 'string') return;
-        var file = fileName(platform.url);
-
+    .then(function (data) {
+      if (!data || !VERSION.test(data.version || '')) throw new Error('downloads.json has no version');
+      ['windows', 'mac'].forEach(function (name) {
+        var entry = data[name];
+        var file = entry && fileName(entry.file);
+        if (!file || !SHA.test(entry.sha256 || '')) return;
         var link = document.querySelector('[data-download="' + name + '"]');
-        if (config.dmg) {
-          var dmg = 'HertzSync-' + manifest.version + '-macOS-AppleSilicon.dmg';
-          if (link) link.href = 'https://github.com/rc0900989-rgb/hertzsync/releases/latest/download/' + dmg;
-          setText('[data-download-version="' + name + '"]', 'Version ' + manifest.version);
-          setText('[data-download-sha="' + name + '"]', 'see the DMG entry on the release page');
-          return;
-        }
-
-        if (!config.pattern.test(file)) return;
-        if (link) link.href = platform.url;
-        setText('[data-download-version="' + name + '"]', 'Version ' + manifest.version);
-
-        var sha = manifest.hertz_manifest &&
-          manifest.hertz_manifest.platforms &&
-          manifest.hertz_manifest.platforms[config.key] &&
-          manifest.hertz_manifest.platforms[config.key].sha256;
-        if (typeof sha === 'string' && /^[a-f0-9]{64}$/i.test(sha)) {
-          setText('[data-download-sha="' + name + '"]', sha.toLowerCase());
-          setText('[data-hash-command="' + name + '"]', config.command.replace('{file}', file));
-        }
+        if (link) link.href = ASSET + data.version + '/' + encodeURIComponent(file);
+        setText('[data-download-version="' + name + '"]', 'Version ' + data.version);
+        setText('[data-download-sha="' + name + '"]', entry.sha256.toLowerCase());
+        setText('[data-hash-command="' + name + '"]', COMMANDS[name].replace('{file}', file));
       });
     })
     .catch(showFallback);

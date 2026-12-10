@@ -1,0 +1,11 @@
+{
+  "version": "1.7.0",
+  "windows": {
+    "file": "HertzSync-1.7.0-Setup-x64.exe",
+    "sha256": "18f505bd68e91df5a21a052f9912b207739ed4850972a0b8d3b0660b59876bed"
+  },
+  "mac": {
+    "file": "HertzSync-1.7.0-macOS-AppleSilicon.dmg",
+    "sha256": "c507b5ab56504b4987310f89f0d770b9bccd9a7167af5ac078ca138b2de34ec1"
+  }
+}
