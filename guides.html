@@ -12,6 +12,16 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=41">
 <script src="theme.js"></script>
+<style>
+.legal{max-width:1040px}
+.legal h1{font-size:clamp(32px,4.5vw,44px);letter-spacing:-.02em;margin-bottom:8px}
+.legal .lead{color:var(--text-2);font-size:16px;margin-bottom:40px}
+.guides-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.guides-grid p{padding:20px 0;border-top:1px solid var(--line);margin:0;color:var(--text-2);font-size:14.5px;line-height:1.6}
+.guides-grid a{color:var(--text);text-decoration:none;font-size:17px}
+.guides-grid a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.guides-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -30,6 +40,7 @@
 <main class="legal wrap">
   <h1>Guides</h1>
   <p class="lead">Practical notes on organizing, searching and playing a large sample library.</p>
+  <div class="guides-grid">
     <p><a href="organize-sample-library.html"><b>How to Organize a Sample Library</b></a><br>Clear the duplicates, sort the categories, and find sounds without moving a single file.</p>
     <p><a href="audition-loops-tempo-key.html"><b>Audition Loops in Your Project's Tempo and Key</b></a><br>Hear every loop matched to your track before it ever reaches the timeline.</p>
     <p><a href="sample-manager-large-libraries.html"><b>A Sample Manager Built for Large Libraries</b></a><br>Million-file libraries, searched and auditioned at speed.</p>
@@ -42,7 +53,8 @@
     <p><a href="match-samples-to-key.html"><b>Match Samples to Your Track's Key</b></a><br>Loops that arrive in tune, without the guesswork.</p>
     <p><a href="rediscover-sounds.html"><b>Rediscover Sounds You Forgot You Owned</b></a><br>Old packs, new ideas, surfaced daily.</p>
     <p><a href="batch-process-sample-pack.html"><b>Batch Process a Sample Pack</b></a><br>One recipe for a whole pack: trim, fade, level, match.</p>
-  <p><a class="btn btn-primary" href="https://unsetlab.gumroad.com/l/nphruc">Get Hertz Sync</a> <a class="btn btn-ghost" href="./">Back to home</a></p>
+  </div>
+  <p style="margin-top:40px"><a class="btn btn-primary" href="https://unsetlab.gumroad.com/l/nphruc">Get Hertz Sync</a> <a class="btn btn-ghost" href="./">Back to home</a></p>
 </main>
 
 <footer>
