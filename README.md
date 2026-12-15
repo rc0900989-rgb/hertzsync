@@ -2,32 +2,32 @@
 
 **[Download for Windows / macOS](https://github.com/rc0900989-rgb/hertzsync/releases/latest)** · **[Website](https://hertzsync.unsetlab.com)**
 
-You own thousands of samples and use the same few. Not because the rest is bad, but because finding something good in 40 folders takes longer than writing the part.
+You own thousands of samples, yet you keep reaching for the same few. Not because the rest are bad—digging through 40 folders just takes longer than writing the part.
 
-Hertz Sync puts every sound you own in one list and plays it in your project's tempo and key. Hold the arrow key and listen your way down the list. When something fits, drag it onto the DAW grid — already in time and in key.
+Hertz Sync puts your entire library in one list and previews every sound in your project's tempo and key. Hold the arrow key and listen your way down the list. When something clicks, drag it straight onto your DAW grid—already locked to time and key.
 
-Made by one person (UnsetLab) for his own beat-making.
+Built by one person (UnsetLab) for his own beat-making.
 
 ## What it does
 
-- **Listen first, decide later.** Run through a whole folder by ear instead of reading filenames.
-- **Everything plays at your tempo and key.** Change your project BPM or key and the list follows.
-- **A/B reference compare.** Pin any sound as Reference B and toggle back and forth while auditioning.
-- **Drag just the part you want.** Select a region on the waveform with beat snap and drop it straight into your DAW.
-- **DAW Float Mode.** Keep a slim, always-on-top strip docked beside your DAW for quick auditioning and dragging.
-- **Build a kit from one sound.** Start with a kick and it finds the snares, claps, and hats that fit by ear. Export as a numbered folder.
+- **Listen first, decide later.** Run through a whole folder by ear instead of hunting through filenames.
+- **Always in tempo and key.** Change your project BPM or key, and every preview follows automatically.
+- **A/B reference compare.** Pin any sound as Reference B and toggle back and forth while you audition.
+- **Drag just the part you want.** Highlight a beat-snapped region on the waveform and drop it straight into your DAW.
+- **DAW Float Mode.** Dock a slim, always-on-top strip beside your DAW for fast auditioning and drag-and-drop.
+- **Build a kit from one sound.** Start with a kick and pull matching snares, claps, and hats by ear, then export as a numbered folder.
 - **Cut loops into hits.** Slice on the beat or by transient.
-- **Today's Dig & Daily Gifts.** Rediscover sounds you own and have never played, plus a fresh set of free sounds to unwrap every day.
-- **Clean up on your terms.** Duplicates and broken files are listed clearly. Nothing is moved or deleted unless you say so.
+- **Today's Dig & Daily Gifts.** Surface forgotten sounds you've never played, plus a fresh batch of free samples to unwrap every day.
+- **Clean up on your terms.** Duplicates and broken files are flagged clearly—nothing gets moved or deleted unless you say so.
 
 ## Your files stay yours
 
-It runs offline, needs no account, and never uploads or edits your samples.
+Runs 100% offline. No account required, and your samples are never uploaded or altered.
 
-Windows 10/11 (64-bit) and macOS (Apple Silicon). Intel Macs aren't supported.
+Windows 10/11 (64-bit) and macOS (Apple Silicon). Intel Macs are not supported.
 
-## Price
+## Pricing
 
-Free to use. Pro is a one-time purchase with no subscription, and there's a 7-day refund.
+Free to use. Pro is a one-time purchase—no subscriptions, backed by a 7-day refund policy.
 
-Questions or bugs: support@unsetlab.com
+Questions or bug reports: support@unsetlab.com
